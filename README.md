@@ -64,7 +64,7 @@ Welcome to the **Advanced Authentication MERN & Next.js** repository! This proje
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/kushalpatel0265/Advanced-Authentication-MERN-Next.js.git
+   git clone https://github.com/kushalpatel0265/Advanced-Authentication.git
    cd Advanced-Authentication-MERN-Next.js
    ```
 
